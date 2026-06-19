@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BlurFade } from "@/components/ui/blur-fade";
+import { TallyForm } from "@/components/tally-form";
 import { works } from "@/content/works";
 
 const experience = [
@@ -305,10 +306,24 @@ export default function Home() {
           </div>
         </section>
 
-        <footer
+        <section
           id="contact"
-          className="border-t border-border/80 px-6 py-12 md:px-10"
+          className="border-t border-border/80 px-6 py-20 md:px-10 md:py-28"
         >
+          <div className="mx-auto max-w-4xl">
+            <p className="text-[11px] font-medium uppercase tracking-[0.25em] text-muted">
+              Work request
+            </p>
+            <p className="mt-4 max-w-2xl font-serif text-3xl leading-tight text-foreground md:text-4xl">
+              Looking to create brands, products, interfaces, or content?
+              Let&apos;s connect.
+            </p>
+
+            <TallyForm />
+          </div>
+        </section>
+
+        <footer className="border-t border-border/80 px-6 py-12 md:px-10">
           <div className="mx-auto flex max-w-6xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <p className="font-serif text-2xl text-foreground">
               Let&apos;s connect.
