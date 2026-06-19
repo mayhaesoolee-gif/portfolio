@@ -3,33 +3,7 @@ import Link from "next/link";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { TallyForm } from "@/components/tally-form";
 import { works } from "@/content/works";
-
-const experience = [
-  {
-    period: "2022 - Present",
-    dateTime: "2022",
-    company: "Samsung Electronics",
-    role: "UX/UI Project Lead (PL) leading design alignment and driving final confirmations with major US telecom carriers and big tech partners like Google.",
-  },
-  {
-    period: "2019 - 2022",
-    dateTime: "2019/2022",
-    company: "Samsung Electronics",
-    role: "Senior Strategist / Designer leading CX strategy, brand visual communication, and visual design strategy.",
-  },
-  {
-    period: "2014 - 2019",
-    dateTime: "2014/2019",
-    company: "Shinsegae",
-    role: "Senior UI/UX Designer and Marketing Design Part Leader managing web/mobile UI/UX and brand experience design.",
-  },
-  {
-    period: "2011 - 2014",
-    dateTime: "2011/2014",
-    company: "Shinsegae",
-    role: "Junior Web / UI/UX Designer managing graphic design and daily design operations.",
-  },
-];
+import { experience } from "@/content/profile";
 
 export default function Home() {
   return (

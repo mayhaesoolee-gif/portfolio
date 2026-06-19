@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Cormorant_Garamond, Geist } from "next/font/google";
 import { MeshBackground } from "@/components/mesh-background";
+import { Chatbot } from "@/components/chatbot";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -40,6 +41,7 @@ export default function RootLayout({
       <body className="relative min-h-full flex flex-col text-foreground">
         <MeshBackground />
         {children}
+        <Chatbot />
       </body>
     </html>
   );
